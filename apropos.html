@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-CLIK | Initiation Numérique</title>
+    <link rel="stylesheet" href="ASSETS/CSS/bootstrap.min.css">
+    <style>
+        .fw-black { font-weight: 900; }
+        .hover-lift { transition: transform 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-10px); }
+        
+        
+        .nav-link { 
+            color: #000 !important; 
+            font-weight: 700; 
+            font-size: 0.9rem;
+        }
+        .btn-inscription {
+            background-color: #198754; /* Vert du modèle */
+            color: white;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-weight: 700;
+            border: none;
+        }
+        .border-yellow-nav {
+            border-bottom: 4px solid #ffc107; /* Ligne jaune du modèle */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white sticky-top border-yellow-nav">
+        <div class="container">
+            <a class="navbar-brand fw-black fs-3 text-danger" href="#">D-CLIK<span class="text-success">.</span></a>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">ACUEIL</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">CONTACT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="btn btn-inscription text-uppercase">S'inscrire</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="py-5 bg-white">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="display-5 fw-black text-danger text-uppercase">Pourquoi choisir D-CLIK ?</h2>
+                    <div class="mx-auto bg-warning" style="height: 5px; width: 80px; border-radius: 2px;"></div>
+                    <p class="lead text-muted mt-3">L'initiation numérique pensée pour votre réussite concrète.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm border-top border-5 border-success p-4 rounded-3">
+                            <h3 class="h4 fw-bold text-dark text-center">Apprentissage Pratique</h3>
+                            <p class="text-secondary text-center">Pas de théorie inutile. Vous manipulez les outils numériques dès le premier jour pour devenir autonome rapidement.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm border-top border-5 border-danger p-4 rounded-3">
+                            <h3 class="h4 fw-bold text-dark text-center">Experts à l'écoute</h3>
+                            <p class="text-secondary text-center">Nos formateurs vous guident pas à pas, s'adaptant à votre rythme pour lever tous vos blocages technologiques.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm border-top border-5 border-warning p-4 rounded-3">
+                            <h3 class="h4 fw-bold text-dark text-center">Compétences d'Avenir</h3>
+                            <p class="text-secondary text-center">Maîtrisez les bases essentielles (Internet, sécurité, outils collaboratifs) pour booster votre employabilité.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="formations" class="py-5 bg-white">
+            <div class="container py-5">
+                <div class="text-center mb-5">
+                    <h2 class="display-5 fw-black text-danger">NOS PARCOURS D-CLIK</h2>
+                    <div class="d-flex justify-content-center gap-2 mt-2">
+                        <div class="bg-danger" style="width: 40px; height: 5px; border-radius: 5px;"></div>
+                        <div class="bg-warning" style="width: 40px; height: 5px; border-radius: 5px;"></div>
+                        <div class="bg-success" style="width: 40px; height: 5px; border-radius: 5px;"></div>
+                    </div>
+                    <p class="text-muted mt-3 fs-5">Choisissez le module adapté à votre niveau et vos objectifs.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 border-0 shadow-lg rounded-4 hover-lift">
+                            <div class="bg-success p-4 text-center text-white rounded-top-4">
+                                <i class="bi bi-mouse2 fs-1"></i>
+                                <h3 class="h4 fw-bold mt-2">PACK DÉCOUVERTE</h3>
+                            </div>
+                            <div class="card-body p-4 text-center">
+                                <p class="text-secondary">Apprenez à manipuler l'ordinateur, le clavier et la souris sans stress.</p>
+                                <hr class="text-success opacity-25">
+                                <p class="fw-bold text-dark mb-0">Durée : 10 Heures</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-4 text-center">
+                                <button class="btn btn-success fw-bold px-4 rounded-pill">VOIR LE DÉTAIL</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 border-0 shadow-lg rounded-4 hover-lift border-top border-5 border-danger">
+                            <div class="bg-white p-4 text-center text-danger rounded-top-4">
+                                <i class="bi bi-file-earmark-text fs-1"></i>
+                                <h3 class="h4 fw-bold mt-2">PACK BUREAUTIQUE</h3>
+                            </div>
+                            <div class="card-body p-4 text-center">
+                                <p class="text-secondary">Maîtrisez Word, Excel et la création de documents professionnels.</p>
+                                <hr class="text-danger opacity-25">
+                                <p class="fw-bold text-dark mb-0">Durée : 20 Heures</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-4 text-center">
+                                <button class="btn btn-danger fw-bold px-4 rounded-pill shadow">EN SAVOIR PLUS</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <div class="card h-100 border-0 shadow-lg rounded-4 hover-lift">
+                            <div class="bg-warning p-4 text-center text-dark rounded-top-4">
+                                <i class="bi bi-shield-lock fs-1 text-danger"></i>
+                                <h3 class="h4 fw-bold mt-2">PACK INTERNET</h3>
+                            </div>
+                            <div class="card-body p-4 text-center">
+                                <p class="text-secondary">Naviguez en sécurité, utilisez vos emails et gérez vos comptes en ligne.</p>
+                                <hr class="text-warning opacity-75">
+                                <p class="fw-bold text-dark mb-0">Durée : 15 Heures</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-4 text-center">
+                                <button class="btn btn-warning fw-bold text-danger px-4 rounded-pill">S'INSCRIRE ICI</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-5">
+        <div class="card text-center border-0 rounded-0">
+            <div class="card-header bg-dark text-white border-bottom border-4 border-warning py-3">
+                D-CLIK 2026
+            </div>
+            <div class="card-body py-5">
+                <h5 class="card-title fw-black text-danger">REJOIGNEZ LA RÉVOLUTION NUMÉRIQUE</h5>
+                <p class="card-text text-muted">Inscrivez-vous dès aujourd'hui pour transformer vos compétences.</p>
+                <a href="#" class="btn btn-success fw-bold px-5 py-2 rounded-pill">S'INSCRIRE</a>
+            </div>
+            <div class="card-footer text-body-secondary bg-light border-top border-4 border-success py-3">
+                &copy; 2026 D-CLIK - Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

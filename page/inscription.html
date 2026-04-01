@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INSCRIPTION</title>
+    <link rel="stylesheet" href="../ASSETS/CSS/bootstrap.min.css">
+    <style>
+        body{
+            background: rgb(160, 160, 72);
+        }
+    </style>
+</head>
+<body>
+        <!-- BOUTON RETOUR -->
+
+    <div class="container-fluid pt-3">
+    <a href="../index.html" class="btn border border-success border-3 text-dark fw-bold shadow-sm">
+        <i class="bi bi-arrow-left"></i> ← Retour
+    </a>
+</div>
+
+            <!-- INSCRIPTION -->
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow border-0">
+                <div class="card-header bg-dark text-white text-center py-3">
+                    <h3 class="mb-0">Créer un compte</h3>
+                </div>
+                <div class="card-body p-4 p-md-5">
+                    <form>
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Prénom</label>
+                                <input type="text" class="form-control" placeholder="Votre prénom" required>
+                            </div>
+                            <div class="col-md-6 mt-3 mt-md-0">
+                                <label class="form-label fw-bold">Nom</label>
+                                <input type="text" class="form-control" placeholder="Votre nom" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Adresse Email</label>
+                            <input type="email" class="form-control" placeholder="exemple@mail.com" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Adresse résidentielle</label>
+                            <input type="text" class="form-control" placeholder="Numéro et nom de rue">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Numéro de téléphone</label>
+                            <input type="tel" class="form-control" placeholder="06 00 00 00 00">
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Mot de passe</label>
+                                <input type="password" class="form-control" placeholder="********" required>
+                            </div>
+                            <div class="col-md-6 mt-3 mt-md-0">
+                                <label class="form-label fw-bold">Confirmer le mot de passe</label>
+                                <input type="password" class="form-control" placeholder="********" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" class="form-check-input" id="terms">
+                            <label class="form-check-label" for="terms">J'accepte les conditions d'utilisation</label>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success btn-lg">S'inscrire maintenant</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="card-footer text-center py-3 bg-light">
+                    <small>Déjà inscrit ? <a href="login.html" class="text-decoration-none">Connectez-vous</a></small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
+</body>
+
+</html>
