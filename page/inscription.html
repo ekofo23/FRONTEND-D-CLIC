@@ -1,89 +1,153 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>INSCRIPTION</title>
+    <title>D-CLIK | INSCRIPTION</title>
     <link rel="stylesheet" href="../ASSETS/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
     <style>
-        body{
-            background: rgb(160, 160, 72);
+        .fw-black { font-weight: 900; }
+        
+        /* Navbar fidèle au modèle */
+        .nav-link { 
+            color: #000 !important; 
+            font-weight: 700; 
+            font-size: 0.9rem;
+        }
+        .btn-inscription-nav {
+            background-color: #198754; 
+            color: white;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-weight: 700;
+            border: none;
+        }
+        .border-yellow-nav {
+            border-bottom: 4px solid #ffc107; 
+        }
+
+        body {
+            background: #f4f4f4; /* Gris clair pour faire ressortir la carte blanche */
+        }
+        
+        .card-header-dclik {
+            border-bottom: 5px solid #ffc107; /* Rappel Jaune */
         }
     </style>
 </head>
 <body>
-        <!-- BOUTON RETOUR -->
 
-    <div class="container-fluid pt-3">
-    <a href="../index.html" class="btn border border-success border-3 text-dark fw-bold shadow-sm">
-        <i class="bi bi-arrow-left"></i> ← Retour
-    </a>
-</div>
+    <nav class="navbar navbar-expand-lg bg-white sticky-top border-yellow-nav">
+        <div class="container">
+            <a class="navbar-brand fw-black fs-3 text-danger" href="../index.html">D-CLIK<span class="text-success">.</span></a>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">ACUEIL</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../apropos.html">A-PROPOS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../contact.html">CONTACT</a>    
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-            <!-- INSCRIPTION -->
-<div class="container my-5">
-    <div class="row justify-content-center">
-        <div class="col-lg-8">
-            <div class="card shadow border-0">
-                <div class="card-header bg-dark text-white text-center py-3">
-                    <h3 class="mb-0">Créer un compte</h3>
-                </div>
-                <div class="card-body p-4 p-md-5">
-                    <form>
-                        <div class="row mb-3">
-                            <div class="col-md-6">
-                                <label class="form-label fw-bold">Prénom</label>
-                                <input type="text" class="form-control" placeholder="Votre prénom" required>
+    <div class="container mt-4">
+        <a href="../index.html" class="btn border border-success border-3 text-dark fw-bold shadow-sm">
+            <i class="bi bi-arrow-left"></i> Retour à l'accueil
+        </a>
+    </div>
+
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                    <div class="card-header bg-dark text-white text-center py-4 card-header-dclik">
+                        <h2 class="fw-black text-uppercase mb-0">Créer un compte <span class="text-danger">D-CLIK</span></h2>
+                        <p class="small mb-0 text-warning">Rejoignez l'initiation numérique dès aujourd'hui</p>
+                    </div>
+                    <div class="card-body p-4 p-md-5">
+                        <form>
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Prénom</label>
+                                    <input type="text" class="form-control border-2" placeholder="Votre prénom" required>
+                                </div>
+                                <div class="col-md-6 mt-3 mt-md-0">
+                                    <label class="form-label fw-bold">Nom</label>
+                                    <input type="text" class="form-control border-2" placeholder="Votre nom" required>
+                                </div>
                             </div>
-                            <div class="col-md-6 mt-3 mt-md-0">
-                                <label class="form-label fw-bold">Nom</label>
-                                <input type="text" class="form-control" placeholder="Votre nom" required>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Adresse Email</label>
+                                <input type="email" class="form-control border-2" placeholder="exemple@mail.com" required>
                             </div>
-                        </div>
 
-                        <div class="mb-3">
-                            <label class="form-label fw-bold">Adresse Email</label>
-                            <input type="email" class="form-control" placeholder="exemple@mail.com" required>
-                        </div>
-
-                        <div class="mb-3">
-                            <label class="form-label fw-bold">Adresse résidentielle</label>
-                            <input type="text" class="form-control" placeholder="Numéro et nom de rue">
-                        </div>
-
-                        <div class="mb-3">
-                            <label class="form-label fw-bold">Numéro de téléphone</label>
-                            <input type="tel" class="form-control" placeholder="06 00 00 00 00">
-                        </div>
-
-                        <div class="row mb-4">
-                            <div class="col-md-6">
-                                <label class="form-label fw-bold">Mot de passe</label>
-                                <input type="password" class="form-control" placeholder="********" required>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Adresse résidentielle</label>
+                                <input type="text" class="form-control border-2" placeholder="Quartier, Rue, Ville">
                             </div>
-                            <div class="col-md-6 mt-3 mt-md-0">
-                                <label class="form-label fw-bold">Confirmer le mot de passe</label>
-                                <input type="password" class="form-control" placeholder="********" required>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Numéro de téléphone</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light fw-bold">+242</span>
+                                    <input type="tel" class="form-control border-2" placeholder="06 000 00 00">
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="mb-4 form-check">
-                            <input type="checkbox" class="form-check-input" id="terms">
-                            <label class="form-check-label" for="terms">J'accepte les conditions d'utilisation</label>
-                        </div>
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Mot de passe</label>
+                                    <input type="password" class="form-control border-2" placeholder="********" required>
+                                </div>
+                                <div class="col-md-6 mt-3 mt-md-0">
+                                    <label class="form-label fw-bold">Confirmer le mot de passe</label>
+                                    <input type="password" class="form-control border-2" placeholder="********" required>
+                                </div>
+                            </div>
 
-                        <div class="d-grid">
-                            <button type="submit" class="btn btn-success btn-lg">S'inscrire maintenant</button>
-                        </div>
-                    </form>
-                </div>
-                <div class="card-footer text-center py-3 bg-light">
-                    <small>Déjà inscrit ? <a href="login.html" class="text-decoration-none">Connectez-vous</a></small>
+                            <div class="mb-4 form-check">
+                                <input type="checkbox" class="form-check-input border-success" id="terms" required>
+                                <label class="form-check-label" for="terms">J'accepte les conditions d'utilisation de D-CLIK</label>
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-success btn-lg fw-bold shadow-sm">S'INSCRIRE MAINTENANT</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="card-footer text-center py-3 bg-light">
+                        <small class="fw-bold">Déjà inscrit ? <a href="login.html" class="text-danger text-decoration-none">Connectez-vous ici</a></small>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-</div> 
-</body>
+    </main>
 
+    <footer class="mt-5">
+        <div class="card text-center border-0 rounded-0 shadow-lg">
+            <div class="card-header bg-dark text-white border-bottom border-4 border-warning py-3">
+                <span class="text-danger fw-bold">D-CLIK</span> 2026
+            </div>
+            <div class="card-body py-4 bg-white">
+                <h5 class="card-title fw-black text-dark">VOTRE AVENIR NUMÉRIQUE COMMENCE ICI</h5>
+                <p class="card-text text-muted">Formation certifiante et accompagnement personnalisé.</p>
+            </div>
+            <div class="card-footer text-body-secondary bg-light border-top border-4 border-success py-3">
+                © 2026 D-CLIK - Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../bootstrap.bundle.min.js"></script>
+</body>
 </html>
